@@ -1,3 +1,40 @@
+## v1.0.0-rc.74 — published prerelease
+Status: published prerelease; this is not V1 STABLE and does not certify all
+71 original requirements. RC74 packages the accepted pilot05b.4 code under a
+coherent release identity with reproducible wheel provenance, an offline
+dependency bundle and a hash-verifying installer.
+
+- Source commit: `7fb39563355ee01140fd12775eb4b52cd9799eeb`
+- Bundle: `iclirius-1.0.0-rc.74-macos-arm64.tar.gz`
+- Bundle SHA-256: `c29522a63da7d1029484ae88936f3de2346fd713453f0a7bd2b50db45f3e56f4`
+- Wheel: `iclirius_openclaw-1.0.0rc74-py3-none-any.whl`
+- Wheel SHA-256: `e0940bdd247de8c1902ded56ae452f1c2601a755086e9db2d2dbc6bb1a41c37c`
+- Installation instructions, SHA256SUMS and bundle manifest are attached to
+  [the GitHub prerelease](https://github.com/iclirius/iclirius-distribution/releases/tag/v1.0.0-rc.74).
+
+The starter profile enables Agent and local Qwen. Historical MEMORY,
+Telegram, Council, WRITE/EXECUTE, external model escalation, web, runtime
+bridge and bulk BOOK ingestion remain disabled. It does not initialize a new
+MEMORY vault or migrate production stores. Real BOOK, CORE-4 and Ledger
+compatibility is not certified. P03/D1 remains NO-GO; F12-R02 remains pending.
+RC73 production is unchanged.
+
+---
+
+---
+
+## v1.0.0-rc.55
+
+Published prerelease (2026-10-24). The existing release contains the wheel
+asset; its published SHA-256 is preserved here. No source revision or bundle
+digest is asserted because they were not verified in the release metadata
+used for this reconciliation.
+
+- Wheel: `iclirius_openclaw-1.0.0rc55-py3-none-any.whl`
+- Wheel SHA-256: `47b17ba854ffe65745d7bca7b1b0a6da83bafba40acf6a913187a17ebb382f42`
+
+---
+
 ## v1.0.0-rc.39
 
 Pristine-node observability fix. Package installation and observational commands remain read-only on an unconfigured machine; identity, trust, membership, service, and runtime artifacts are created only by explicit lifecycle commands. RC38 remains immutable. Physical Mac C pristine retest is pending.
