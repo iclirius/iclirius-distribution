@@ -173,3 +173,17 @@ Release candidate with Doctor deep diagnostics, NodeCapabilityProfile, role-awar
 
 Artifact: `iclirius-1.0.0-rc.2.tar.gz`
 SHA-256: `5422e2d7f4c78ac496cd21870cab87e72df50237a61634cec7aca47d4c4251e`
+## v1.0.0-rc.76 — published prerelease
+
+Status: published prerelease; not V1 STABLE and not certification of all 71 original requirements.
+
+- Source commit: `db91d1d50cdfa972ae224d4bb166a9aaa57a1a24`
+- Bundle: `iclirius-1.0.0-rc.76-macos-arm64.tar.gz`
+- Bundle SHA-256: `357784f289ab47b5491ec1edf3c9eff5fdbdd17274f213c0ec82343540d6c2db`
+- Wheel: `iclirius_openclaw-1.0.0rc76-py3-none-any.whl`
+- Wheel SHA-256: `e753f8403db5f0065bdd7e5bcfa23934ab84be7e74920cc1c7f4a85dab424a43`
+- [GitHub prerelease and attached checksums, provenance, manifest, notes, and installation guide](https://github.com/iclirius/iclirius-distribution/releases/tag/v1.0.0-rc.76)
+
+The independent RC76 MEMORY vault and recovery from a copied vault were demonstrated by the Owner. MEMORY remains disabled in the daily profile because Keychain access from the sandbox is pending. The author-filter limitation in the BOOK catalog is known; WEB research is not enabled. Telegram polling, Council, WRITE/EXECUTE, external model escalation, runtime bridge, and bulk BOOK ingestion remain disabled in the example profile. RC75 remains the private rollback baseline. This release is not V1 STABLE.
+
+---
